@@ -1,5 +1,14 @@
-* [리액트 프로젝트 기술 스택 및 초기 설정][]
-* [코딩 컨벤션][]
+### **9월 4일(월) 작업**
+> * [리액트 프로젝트 기술 스택 및 초기 설정][]
+> * [코딩 컨벤션][]
+> * [ERD][]
+> * [flow chart][]
+> * [피그마 시안 제작][]
+> * [프로젝트 기획 발표 준비][]
 
 [리액트 프로젝트 기술 스택 및 초기 설정]: https://github.com/FRONTENDSCHOOL6/finalize-react-6/wiki/%5B%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95%5D
 [코딩 컨벤션]: https://github.com/FRONTENDSCHOOL6/finalize-react-6/wiki/%5B%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98%5D
+[ERD]: https://gitmind.com/app/docs/f3prccij
+[flow chart]: https://drive.google.com/file/d/10czAxgwptkbSZGJLL9iXDTfEJyJDNKyJ/view?usp=sharing
+[프로젝트 기획 발표 준비]: https://www.canva.com/design/DAFtdmN0wvE/e3czGPQgz4s9FwcDK_W-mA/view?utm_content=DAFtdmN0wvE&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+[피그마 시안 제작]: https://www.figma.com/file/UpxfqdM2LtCe5kEIrtfO4m/WireFrame-%E2%80%93-React-Project-6?type=design&t=aSzsXi82S3Vyw3vd-6
