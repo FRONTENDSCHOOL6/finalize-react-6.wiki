@@ -11,3 +11,4 @@
 3. 프로젝트 레포지토리  
 Settings => pages => Build and deployment  
 Branch : gh-pages
+Select folder : /(root)
